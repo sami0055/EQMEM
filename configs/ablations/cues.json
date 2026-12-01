@@ -1,0 +1,13 @@
+{
+ "_comment": "Ablation of configs/eqmem_online.json: cues = True. Run with --name eqmem_cues.",
+ "window_frames": 4,
+ "window_res": "h",
+ "memory_groups": 8,
+ "layout": "2b",
+ "cues": true,
+ "store_groups": null,
+ "store_policy": "uni",
+ "alpha": 0.02,
+ "lam": Infinity,
+ "max_new_tokens": 128
+}

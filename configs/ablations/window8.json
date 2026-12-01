@@ -1,0 +1,13 @@
+{
+ "_comment": "Ablation of configs/eqmem_online.json: window_frames = 8. Run with --name eqmem_window8.",
+ "window_frames": 8,
+ "window_res": "h",
+ "memory_groups": 8,
+ "layout": "2b",
+ "cues": false,
+ "store_groups": null,
+ "store_policy": "uni",
+ "alpha": 0.02,
+ "lam": Infinity,
+ "max_new_tokens": 128
+}

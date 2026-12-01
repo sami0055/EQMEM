@@ -1,0 +1,13 @@
+torch>=2.4
+transformers>=4.49,<4.58
+accelerate
+numpy
+pandas
+pyarrow
+scipy
+av
+decord
+matplotlib
+huggingface_hub
+hf_transfer
+pytest

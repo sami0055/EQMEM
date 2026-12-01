@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.bbl
+paper/build.log
+paper/bib.log
+paper/pilot_build.log
+paper/pilot_report.aux
+paper/pilot_report.log
+paper/pilot_report.out

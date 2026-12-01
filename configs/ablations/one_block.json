@@ -1,0 +1,13 @@
+{
+ "_comment": "Ablation of configs/eqmem_online.json: layout = 1b. Run with --name eqmem_one_block.",
+ "window_frames": 4,
+ "window_res": "h",
+ "memory_groups": 8,
+ "layout": "1b",
+ "cues": false,
+ "store_groups": null,
+ "store_policy": "uni",
+ "alpha": 0.02,
+ "lam": Infinity,
+ "max_new_tokens": 128
+}

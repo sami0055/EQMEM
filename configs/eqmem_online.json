@@ -1,0 +1,36 @@
+{
+ "_comment": "EQ-Mem reader for the online protocol (OVO-Bench, StreamingBench). lam is set by scripts/calibrate.py on the development split.",
+ "window_frames": 4,
+ "window_res": "h",
+ "memory_groups": 8,
+ "layout": "2b",
+ "cues": false,
+ "store_groups": null,
+ "store_policy": "uni",
+ "alpha": 0.02,
+ "lam": 0.46743,
+ "max_new_tokens": 128,
+ "_calibration": {
+  "alpha": 0.02,
+  "lambda": 0.46743,
+  "n_calibration": 1007,
+  "n_videos": 300,
+  "calibration_harm": 0.018867924528301886,
+  "calibration_gain": 0.023833167825223437,
+  "deferral_rate": 0.1628599801390268,
+  "benchmarks": {
+   "ovobench": {
+    "n": 601,
+    "perception": 61.23128119800333,
+    "memory": 59.567387687188024
+   },
+   "streamingbench": {
+    "n": 406,
+    "perception": 77.0935960591133,
+    "memory": 76.60098522167488
+   }
+  },
+  "run": "pilot_results/rows",
+  "split": null
+ }
+}

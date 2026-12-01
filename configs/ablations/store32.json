@@ -1,0 +1,13 @@
+{
+ "_comment": "Ablation of configs/eqmem_online.json: store_groups = 32. Run with --name eqmem_store32.",
+ "window_frames": 4,
+ "window_res": "h",
+ "memory_groups": 8,
+ "layout": "2b",
+ "cues": false,
+ "store_groups": 32,
+ "store_policy": "uni",
+ "alpha": 0.02,
+ "lam": Infinity,
+ "max_new_tokens": 128
+}

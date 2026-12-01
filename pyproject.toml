@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eqmem"
+version = "0.5.0"
+description = "EQ-Mem: risk-controlled memory reading for streaming video-LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "transformers>=4.49,<4.58", "accelerate", "numpy", "pandas", "pyarrow", "scipy", "av", "decord", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
