@@ -1,0 +1,511 @@
+=== job 419156  bench=mlvu  K=kall  pass 1  start Sun Dec  6 09:35:53 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.07s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.09s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.08it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.05it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.13s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.15s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:24<00:08,  8.98s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:24<00:08,  8.99s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:30<00:00,  7.83s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:30<00:00,  6.02s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:30<00:00,  7.83s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:30<00:00,  6.02s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 1] 1087 questions | protocol offline | methods ['eqmem', 'fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 0] 1087 questions | protocol offline | methods ['eqmem', 'fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] 10/1087 questions, 82.1 s/question, host memory 2.7 GB, GPU peak 27.4 GB
+[shard 1] 10/1087 questions, 96.5 s/question, host memory 2.8 GB, GPU peak 25.4 GB
+[shard 0] 20/1087 questions, 77.9 s/question, host memory 2.7 GB, GPU peak 27.7 GB
+[shard 1] 20/1087 questions, 93.2 s/question, host memory 2.8 GB, GPU peak 27.9 GB
+[shard 0] 30/1087 questions, 76.3 s/question, host memory 2.8 GB, GPU peak 27.7 GB
+[shard 1] 30/1087 questions, 85.4 s/question, host memory 2.7 GB, GPU peak 28.9 GB
+[shard 0] 40/1087 questions, 72.6 s/question, host memory 2.8 GB, GPU peak 28.4 GB
+[shard 1] 40/1087 questions, 79.9 s/question, host memory 2.8 GB, GPU peak 28.9 GB
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x11af48c0] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[h264 @ 0x3bab9900] mmco: unref short failure
+[shard 0] 50/1087 questions, 75.5 s/question, host memory 2.8 GB, GPU peak 28.4 GB
+[shard 1] 50/1087 questions, 76.6 s/question, host memory 2.7 GB, GPU peak 28.9 GB
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[h264 @ 0x4d576600] mmco: unref short failure
+[shard 1] 60/1087 questions, 75.1 s/question, host memory 2.9 GB, GPU peak 28.9 GB
+[shard 0] 60/1087 questions, 75.3 s/question, host memory 2.9 GB, GPU peak 29.2 GB
+[shard 1] 70/1087 questions, 78.4 s/question, host memory 3.0 GB, GPU peak 29.6 GB
+[shard 0] 70/1087 questions, 79.4 s/question, host memory 3.0 GB, GPU peak 29.2 GB
+[shard 1] 80/1087 questions, 79.0 s/question, host memory 3.0 GB, GPU peak 29.8 GB
+[shard 0] 80/1087 questions, 80.4 s/question, host memory 3.0 GB, GPU peak 29.3 GB
+[shard 0] 90/1087 questions, 77.2 s/question, host memory 3.0 GB, GPU peak 29.3 GB
+[shard 1] 90/1087 questions, 77.5 s/question, host memory 3.0 GB, GPU peak 30.3 GB
+[shard 1] 100/1087 questions, 77.0 s/question, host memory 3.0 GB, GPU peak 30.7 GB
+[shard 0] 100/1087 questions, 79.6 s/question, host memory 3.0 GB, GPU peak 29.3 GB
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[h264 @ 0x65a86100] mmco: unref short failure
+[shard 1] 110/1087 questions, 77.1 s/question, host memory 3.0 GB, GPU peak 30.7 GB
+[shard 0] 110/1087 questions, 80.3 s/question, host memory 3.0 GB, GPU peak 29.9 GB
+[shard 1] 120/1087 questions, 77.5 s/question, host memory 3.0 GB, GPU peak 30.7 GB
+[shard 0] 120/1087 questions, 80.5 s/question, host memory 3.0 GB, GPU peak 31.0 GB
+[shard 1] 130/1087 questions, 76.0 s/question, host memory 3.0 GB, GPU peak 30.7 GB
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[h264 @ 0x5fadc480] mmco: unref short failure
+[shard 1] 140/1087 questions, 75.1 s/question, host memory 3.0 GB, GPU peak 30.7 GB
+[shard 0] 130/1087 questions, 81.6 s/question, host memory 3.0 GB, GPU peak 31.0 GB
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[h264 @ 0x865767c0] mmco: unref short failure
+[shard 1] 150/1087 questions, 75.3 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 0] 140/1087 questions, 81.8 s/question, host memory 3.0 GB, GPU peak 31.6 GB
+[shard 0] 150/1087 questions, 81.0 s/question, host memory 3.0 GB, GPU peak 31.6 GB
+[shard 1] 160/1087 questions, 76.0 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 1] 170/1087 questions, 76.6 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 0] 160/1087 questions, 82.3 s/question, host memory 3.0 GB, GPU peak 31.6 GB
+[shard 1] 180/1087 questions, 77.3 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 0] 170/1087 questions, 82.3 s/question, host memory 3.0 GB, GPU peak 31.6 GB
+[shard 1] 190/1087 questions, 77.4 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 0] 180/1087 questions, 82.4 s/question, host memory 3.0 GB, GPU peak 31.7 GB
+[shard 1] 200/1087 questions, 77.0 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 0] 190/1087 questions, 81.6 s/question, host memory 3.0 GB, GPU peak 31.7 GB
+[shard 1] 210/1087 questions, 77.3 s/question, host memory 3.0 GB, GPU peak 32.2 GB
+[shard 0] 200/1087 questions, 82.2 s/question, host memory 3.0 GB, GPU peak 31.7 GB
+[shard 1] 220/1087 questions, 76.9 s/question, host memory 3.0 GB, GPU peak 32.2 GB
+[shard 0] 210/1087 questions, 81.3 s/question, host memory 3.0 GB, GPU peak 31.8 GB
+[shard 1] 230/1087 questions, 77.4 s/question, host memory 3.0 GB, GPU peak 32.7 GB
+[shard 0] 220/1087 questions, 82.2 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[h264 @ 0x84aa6280] mmco: unref short failure
+[shard 1] 240/1087 questions, 77.2 s/question, host memory 3.1 GB, GPU peak 32.7 GB
+[shard 0] 230/1087 questions, 81.5 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[shard 1] 250/1087 questions, 76.9 s/question, host memory 3.1 GB, GPU peak 32.7 GB
+[shard 0] 240/1087 questions, 81.4 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[shard 1] 260/1087 questions, 77.0 s/question, host memory 3.0 GB, GPU peak 33.3 GB
+[shard 0] 250/1087 questions, 81.7 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[shard 1] 270/1087 questions, 76.6 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 260/1087 questions, 81.4 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[shard 1] 280/1087 questions, 75.9 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 1] 290/1087 questions, 75.4 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 270/1087 questions, 81.1 s/question, host memory 3.0 GB, GPU peak 32.3 GB
+[shard 0] error on needle:1 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 991.38 MiB is free. Including non-PyTorch memory, this process has 34.94 GiB memory in use. Process 1853688 has 43.36 GiB memory in use. Of the allocated memory 30.74 GiB is allocated b
+[shard 0] error on needle:1 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.02 GiB is free. Including non-PyTorch memory, this process has 34.89 GiB memory in use. Process 1853688 has 43.36 GiB memory in use. Of the allocated memory 30.60 GiB is allocated by 
+[shard 0] error on needle:5 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.15 GiB. GPU 0 has a total capacity of 79.28 GiB of which 979.38 MiB is free. Including non-PyTorch memory, this process has 34.95 GiB memory in use. Process 1853688 has 43.36 GiB memory in use. Of the allocated memory 30.77 GiB is allocated b
+[shard 0] error on needle:5 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.02 GiB is free. Including non-PyTorch memory, this process has 34.89 GiB memory in use. Process 1853688 has 43.36 GiB memory in use. Of the allocated memory 28.48 GiB is allocated by 
+[shard 1] 300/1087 questions, 74.7 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] error on needle:15 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.28 GiB is free. Including non-PyTorch memory, this process has 34.62 GiB memory in use. Process 1853688 has 43.36 GiB memory in use. Of the allocated memory 28.24 GiB is allocated by 
+[shard 0] 280/1087 questions, 81.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 310/1087 questions, 74.6 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 290/1087 questions, 80.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 0] 300/1087 questions, 79.3 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 320/1087 questions, 74.6 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 310/1087 questions, 79.3 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 330/1087 questions, 75.1 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 1] error on needle:124 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.14 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.40 GiB memory in use. Of the allocated memory 26.59 GiB is allocated by 
+[shard 0] 320/1087 questions, 78.8 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] error on needle:140 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.20 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.34 GiB memory in use. Of the allocated memory 26.47 GiB is allocated by 
+[shard 1] 340/1087 questions, 75.4 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 1] error on needle:142 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.21 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.34 GiB memory in use. Of the allocated memory 26.47 GiB is allocated by 
+[shard 0] 330/1087 questions, 78.7 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] error on needle:160 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.35 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.19 GiB memory in use. Of the allocated memory 26.42 GiB is allocated by 
+[shard 1] 350/1087 questions, 75.3 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 340/1087 questions, 78.0 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 360/1087 questions, 75.1 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 350/1087 questions, 78.1 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 370/1087 questions, 74.6 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 360/1087 questions, 77.4 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] error on needle:208 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.54 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.00 GiB memory in use. Of the allocated memory 27.01 GiB is allocated by 
+[shard 1] 380/1087 questions, 74.4 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 370/1087 questions, 77.4 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 390/1087 questions, 74.1 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 380/1087 questions, 77.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] error on needle:258 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.54 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 31.01 GiB memory in use. Of the allocated memory 26.16 GiB is allocated by 
+[shard 1] error on needle:258 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.59 GiB is free. Process 1853687 has 46.72 GiB memory in use. Including non-PyTorch memory, this process has 30.95 GiB memory in use. Of the allocated memory 24.03 GiB is allocated by 
+[shard 1] 400/1087 questions, 74.0 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 390/1087 questions, 76.7 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 410/1087 questions, 73.7 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 1] error on needle:286 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.14 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.97 GiB is free. Process 1853687 has 46.73 GiB memory in use. Including non-PyTorch memory, this process has 30.57 GiB memory in use. Of the allocated memory 26.27 GiB is allocated by 
+[shard 1] error on needle:286 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 2.02 GiB is free. Process 1853687 has 46.73 GiB memory in use. Including non-PyTorch memory, this process has 30.52 GiB memory in use. Of the allocated memory 26.95 GiB is allocated by 
+[shard 0] 400/1087 questions, 76.4 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] error on needle:290 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.15 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.96 GiB is free. Process 1853687 has 46.73 GiB memory in use. Including non-PyTorch memory, this process has 30.58 GiB memory in use. Of the allocated memory 26.85 GiB is allocated by 
+[shard 1] 420/1087 questions, 74.0 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 410/1087 questions, 76.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 430/1087 questions, 73.4 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 420/1087 questions, 75.5 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 440/1087 questions, 72.9 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 430/1087 questions, 75.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 0] 440/1087 questions, 74.7 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 450/1087 questions, 74.1 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 450/1087 questions, 74.4 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 0] 460/1087 questions, 75.9 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 460/1087 questions, 76.2 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 470/1087 questions, 76.5 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 470/1087 questions, 79.1 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 480/1087 questions, 79.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 480/1087 questions, 81.0 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 490/1087 questions, 80.8 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 490/1087 questions, 84.5 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 500/1087 questions, 83.9 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 0] 510/1087 questions, 84.8 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 500/1087 questions, 86.6 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 1] 510/1087 questions, 87.2 s/question, host memory 3.1 GB, GPU peak 33.5 GB
+[shard 0] 520/1087 questions, 86.2 s/question, host memory 3.0 GB, GPU peak 36.2 GB
+[shard 1] 520/1087 questions, 88.6 s/question, host memory 3.0 GB, GPU peak 33.5 GB
+[shard 0] 530/1087 questions, 88.3 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 530/1087 questions, 89.8 s/question, host memory 3.0 GB, GPU peak 33.6 GB
+[shard 0] 540/1087 questions, 90.6 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 540/1087 questions, 91.6 s/question, host memory 3.1 GB, GPU peak 33.6 GB
+[shard 0] 550/1087 questions, 92.6 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 550/1087 questions, 93.3 s/question, host memory 3.3 GB, GPU peak 33.9 GB
+[shard 0] 560/1087 questions, 93.8 s/question, host memory 3.1 GB, GPU peak 36.2 GB
+[shard 1] 560/1087 questions, 94.5 s/question, host memory 3.3 GB, GPU peak 34.3 GB
+[shard 0] 570/1087 questions, 94.8 s/question, host memory 3.4 GB, GPU peak 36.2 GB
+[shard 1] 570/1087 questions, 95.9 s/question, host memory 3.3 GB, GPU peak 34.3 GB
+[shard 0] 580/1087 questions, 95.9 s/question, host memory 3.0 GB, GPU peak 36.8 GB
+[shard 1] 580/1087 questions, 96.7 s/question, host memory 3.3 GB, GPU peak 34.6 GB
+[shard 0] 590/1087 questions, 96.4 s/question, host memory 3.1 GB, GPU peak 36.8 GB
+[shard 1] 590/1087 questions, 97.8 s/question, host memory 3.3 GB, GPU peak 34.7 GB
+[shard 0] 600/1087 questions, 98.2 s/question, host memory 2.8 GB, GPU peak 37.1 GB
+[shard 1] 600/1087 questions, 98.9 s/question, host memory 3.0 GB, GPU peak 34.7 GB
+[shard 0] 610/1087 questions, 99.0 s/question, host memory 2.8 GB, GPU peak 37.1 GB
+[shard 1] 610/1087 questions, 100.0 s/question, host memory 3.1 GB, GPU peak 35.1 GB
+[shard 0] 620/1087 questions, 99.5 s/question, host memory 2.8 GB, GPU peak 37.1 GB
+[shard 1] 620/1087 questions, 100.8 s/question, host memory 3.1 GB, GPU peak 35.1 GB
+[shard 0] 630/1087 questions, 99.3 s/question, host memory 2.8 GB, GPU peak 37.2 GB
+[shard 0] 640/1087 questions, 98.6 s/question, host memory 2.8 GB, GPU peak 37.2 GB
+[shard 1] 630/1087 questions, 100.4 s/question, host memory 3.1 GB, GPU peak 35.1 GB
+[shard 0] 650/1087 questions, 98.3 s/question, host memory 2.8 GB, GPU peak 37.9 GB
+[shard 1] 640/1087 questions, 99.9 s/question, host memory 3.1 GB, GPU peak 35.1 GB
+[shard 0] 660/1087 questions, 97.6 s/question, host memory 2.8 GB, GPU peak 37.9 GB
+[shard 1] 650/1087 questions, 99.1 s/question, host memory 3.1 GB, GPU peak 35.1 GB
+[shard 0] 670/1087 questions, 97.1 s/question, host memory 2.8 GB, GPU peak 37.9 GB
+[shard 1] 660/1087 questions, 99.0 s/question, host memory 3.1 GB, GPU peak 35.6 GB
+[shard 0] 680/1087 questions, 96.5 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 670/1087 questions, 98.2 s/question, host memory 3.1 GB, GPU peak 35.6 GB
+[shard 0] 690/1087 questions, 96.0 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 680/1087 questions, 97.6 s/question, host memory 3.1 GB, GPU peak 35.6 GB
+[shard 0] 700/1087 questions, 95.3 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 690/1087 questions, 97.2 s/question, host memory 3.1 GB, GPU peak 35.8 GB
+[shard 0] 710/1087 questions, 94.9 s/question, host memory 2.8 GB, GPU peak 38.9 GB
+[shard 1] 700/1087 questions, 96.7 s/question, host memory 3.1 GB, GPU peak 35.8 GB
+[shard 0] 720/1087 questions, 94.4 s/question, host memory 2.8 GB, GPU peak 39.0 GB
+[shard 1] 710/1087 questions, 96.5 s/question, host memory 3.1 GB, GPU peak 36.7 GB
+[shard 0] 730/1087 questions, 94.1 s/question, host memory 2.8 GB, GPU peak 39.0 GB
+[shard 1] 720/1087 questions, 96.3 s/question, host memory 3.1 GB, GPU peak 36.9 GB
+[shard 1] error on count:197 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.24 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.09 GiB memory in use. Of the allocated memory 32.86 GiB is allocated by 
+[shard 0] 740/1087 questions, 94.0 s/question, host memory 2.8 GB, GPU peak 39.2 GB
+[shard 1] error on count:205 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.15 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.25 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.09 GiB memory in use. Of the allocated memory 31.93 GiB is allocated by 
+[shard 1] error on count:205 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.30 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.03 GiB memory in use. Of the allocated memory 28.99 GiB is allocated by 
+[shard 1] error on order:1 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.23 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.10 GiB memory in use. Of the allocated memory 32.79 GiB is allocated by 
+[shard 1] 730/1087 questions, 96.3 s/question, host memory 3.1 GB, GPU peak 37.4 GB
+[shard 0] 750/1087 questions, 93.9 s/question, host memory 2.8 GB, GPU peak 39.3 GB
+[shard 1] error on order:13 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.15 GiB. GPU 0 has a total capacity of 79.28 GiB of which 2.04 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 36.29 GiB memory in use. Of the allocated memory 31.24 GiB is allocated by 
+[shard 1] error on order:15 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 2.04 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 36.29 GiB memory in use. Of the allocated memory 32.27 GiB is allocated by 
+[shard 1] 740/1087 questions, 96.2 s/question, host memory 3.1 GB, GPU peak 37.4 GB
+[shard 0] 760/1087 questions, 93.9 s/question, host memory 2.8 GB, GPU peak 39.4 GB
+[shard 1] 750/1087 questions, 96.0 s/question, host memory 3.1 GB, GPU peak 37.4 GB
+[shard 0] 770/1087 questions, 93.7 s/question, host memory 2.8 GB, GPU peak 40.0 GB
+[shard 1] 760/1087 questions, 95.7 s/question, host memory 3.1 GB, GPU peak 37.4 GB
+[shard 0] 780/1087 questions, 94.0 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 770/1087 questions, 95.7 s/question, host memory 3.1 GB, GPU peak 37.7 GB
+[shard 0] 790/1087 questions, 93.9 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] error on order:107 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.15 GiB. GPU 0 has a total capacity of 79.28 GiB of which 597.38 MiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.74 GiB memory in use. Of the allocated memory 32.62 GiB is allocated b
+[shard 1] 780/1087 questions, 95.7 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 1] error on order:115 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 2.12 GiB. GPU 0 has a total capacity of 79.28 GiB of which 595.38 MiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 37.75 GiB memory in use. Of the allocated memory 30.34 GiB is allocated b
+[shard 0] 800/1087 questions, 93.7 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 790/1087 questions, 95.4 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 810/1087 questions, 93.4 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 800/1087 questions, 95.0 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 820/1087 questions, 93.0 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 810/1087 questions, 94.8 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 830/1087 questions, 92.8 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 820/1087 questions, 94.4 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 840/1087 questions, 92.4 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] error on order:195 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.62 GiB. GPU 0 has a total capacity of 79.28 GiB of which 1.58 GiB is free. Process 1853687 has 40.94 GiB memory in use. Including non-PyTorch memory, this process has 36.75 GiB memory in use. Of the allocated memory 28.91 GiB is allocated by 
+[shard 1] 830/1087 questions, 94.0 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 850/1087 questions, 92.1 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 0] 860/1087 questions, 91.7 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 840/1087 questions, 93.9 s/question, host memory 3.1 GB, GPU peak 38.0 GB
+[shard 0] 870/1087 questions, 91.1 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 0] 880/1087 questions, 90.3 s/question, host memory 2.8 GB, GPU peak 40.2 GB
+[shard 1] 850/1087 questions, 93.6 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 890/1087 questions, 89.8 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 860/1087 questions, 93.1 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 900/1087 questions, 89.2 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 870/1087 questions, 92.4 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 910/1087 questions, 88.6 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 880/1087 questions, 91.7 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 890/1087 questions, 91.0 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 920/1087 questions, 88.1 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] error on anomaly_reco:74 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 79.28 GiB of which 713.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.62 GiB memory in use. Of the allocated memory 30.20 GiB is allocated b
+[shard 0] 930/1087 questions, 87.4 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 900/1087 questions, 90.3 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] error on anomaly_reco:90 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.80 GiB. GPU 0 has a total capacity of 79.28 GiB of which 699.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.63 GiB memory in use. Of the allocated memory 33.21 GiB is allocated b
+[shard 1] error on anomaly_reco:90 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 79.28 GiB of which 709.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.62 GiB memory in use. Of the allocated memory 30.75 GiB is allocated b
+[shard 1] error on anomaly_reco:92 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 79.28 GiB of which 707.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.63 GiB memory in use. Of the allocated memory 33.03 GiB is allocated b
+[shard 0] 940/1087 questions, 86.8 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 910/1087 questions, 89.9 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 950/1087 questions, 86.2 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 920/1087 questions, 89.2 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] error on anomaly_reco:136 / eqmem: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.80 GiB. GPU 0 has a total capacity of 79.28 GiB of which 699.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.63 GiB memory in use. Of the allocated memory 33.32 GiB is allocated b
+[shard 1] error on anomaly_reco:136 / full: OutOfMemoryError('CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 79.28 GiB of which 707.38 MiB is free. Process 1853687 has 40.95 GiB memory in use. Including non-PyTorch memory, this process has 37.63 GiB memory in use. Of the allocated memory 30.83 GiB is allocated b
+[shard 1] 930/1087 questions, 88.6 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 960/1087 questions, 85.9 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 940/1087 questions, 88.0 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 950/1087 questions, 87.3 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 960/1087 questions, 86.9 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 970/1087 questions, 86.1 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 970/1087 questions, 86.7 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 980/1087 questions, 86.0 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 980/1087 questions, 86.6 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 990/1087 questions, 85.8 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 990/1087 questions, 86.4 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1000/1087 questions, 85.7 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 1000/1087 questions, 86.4 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1010/1087 questions, 86.0 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 1010/1087 questions, 86.8 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1020/1087 questions, 86.1 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[h264 @ 0x8d81d980] mmco: unref short failure
+[shard 0] 1030/1087 questions, 85.7 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 1020/1087 questions, 86.7 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 1] 1030/1087 questions, 86.4 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1040/1087 questions, 85.8 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 1040/1087 questions, 86.4 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1050/1087 questions, 85.9 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[shard 1] 1050/1087 questions, 86.3 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1060/1087 questions, 85.9 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[shard 1] 1060/1087 questions, 86.3 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[shard 0] 1070/1087 questions, 85.7 s/question, host memory 2.6 GB, GPU peak 40.2 GB
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x197735c0] mmco: unref short failure
+[h264 @ 0x197735c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x80019580] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x50a8ff00] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[shard 1] 1070/1087 questions, 86.1 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[shard 0] 1080/1087 questions, 85.3 s/question, host memory 2.5 GB, GPU peak 40.2 GB
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x876822c0] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[h264 @ 0x822e6880] mmco: unref short failure
+[shard 0] finished 1087 questions in 1542.9 min
+[shard 1] 1080/1087 questions, 86.0 s/question, host memory 2.8 GB, GPU peak 38.0 GB
+[h264 @ 0x64f50880] mmco: unref short failure
+[h264 @ 0x64f50880] mmco: unref short failure
+[h264 @ 0x64f50880] mmco: unref short failure
+[h264 @ 0x64f50880] mmco: unref short failure
+[h264 @ 0x64f50880] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[h264 @ 0x57274c00] mmco: unref short failure
+[shard 1] finished 1087 questions in 1553.4 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem                        {"M-Avg": 69.65, "n": 2159, "n_rows": 2159, "mean_tokens": 31482.39}
+eqmem_memory                 {"M-Avg": 69.65, "n": 2159, "n_rows": 2159, "mean_tokens": 30469.22}
+eqmem_perception             {"M-Avg": 45.05, "n": 2159, "n_rows": 2159, "mean_tokens": 1013.17}
+fluxmem                      {"M-Avg": 70.27, "n": 2174, "n_rows": 2174, "mean_tokens": 18222.26}
+full                         {"M-Avg": 69.47, "n": 2159, "n_rows": 2159, "mean_tokens": 29797.12}
+errors logged so far: 30 (see /home/av354855/EQMEM/workspace/eqmem_runs/table2_offline/mlvu/errors_*.jsonl)
+=== job 419156  bench=mlvu  K=kall  pass 1  end Mon Dec  7 11:30:08 EST 2026
+=== job 419156  bench=mlvu  K=kall  pass 2  start Mon Dec  7 11:30:08 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:13<00:53, 13.39s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:13<00:53, 13.41s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:26<00:40, 13.51s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:27<00:40, 13.54s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:40<00:26, 13.38s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:40<00:26, 13.39s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:41<00:08,  8.47s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:41<00:08,  8.48s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  5.49s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  8.28s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  5.50s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:41<00:00,  8.28s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 0] 1087 questions | protocol offline | methods ['eqmem', 'fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 1] 1087 questions | protocol offline | methods ['eqmem', 'fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] finished 3 questions in 7.9 min
+[shard 1] 726/1087 questions, 122.9 s/question, host memory 2.5 GB, GPU peak 31.3 GB
+[shard 1] 924/1087 questions, 102.1 s/question, host memory 2.5 GB, GPU peak 31.3 GB
+[shard 1] finished 20 questions in 34.0 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem                        {"M-Avg": 69.57, "n": 2174, "n_rows": 2174, "mean_tokens": 31677.52}
+eqmem_memory                 {"M-Avg": 69.57, "n": 2174, "n_rows": 2174, "mean_tokens": 30664.84}
+eqmem_perception             {"M-Avg": 45.15, "n": 2174, "n_rows": 2174, "mean_tokens": 1012.68}
+fluxmem                      {"M-Avg": 70.27, "n": 2174, "n_rows": 2174, "mean_tokens": 18222.26}
+full                         {"M-Avg": 69.41, "n": 2174, "n_rows": 2174, "mean_tokens": 29986.39}
+errors logged so far: 30 (see /home/av354855/EQMEM/workspace/eqmem_runs/table2_offline/mlvu/errors_*.jsonl)
+=== job 419156  bench=mlvu  K=kall  pass 2  end Mon Dec  7 12:05:15 EST 2026

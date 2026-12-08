@@ -1,0 +1,11 @@
+videomme: 300 questions, 100 videos
+row                          n    short   medium     long      all      tok
+P                          300     51.9     37.8     34.2     39.0    1.02k
+M                          300     83.3     65.2     55.0     64.7   37.94k
+EQ                         300     59.3     54.8     38.7     49.7   13.49k
+ORA                        300     83.3     68.9     60.4     68.3   38.96k
+deferral (5-fold over videos, alpha=0.02): harm 1.7%  gain 12.3%  deferred 31%  lambda 0.533, 0.533, 0.529, 0.559, 0.533
+  EQ-P                       ALL: +10.7 [+6.7, +14.7] p=0.000  VMME-long: +4.5 [-1.8, +10.8] p=0.272  VMME-medium: +17.0 [+11.1, +23.7] p=0.000  VMME-short: +7.4 [+1.9, +14.8] p=0.123
+  EQ-M                       ALL: -15.0 [-19.3, -10.7] p=0.000  VMME-long: -16.2 [-23.4, -9.0] p=0.000  VMME-medium: -10.4 [-16.3, -4.4] p=0.002  VMME-short: -24.1 [-35.2, -14.8] p=0.001
+  M-P                        ALL: +25.7 [+19.7, +31.7] p=0.000  VMME-long: +20.7 [+10.8, +30.6] p=0.000  VMME-medium: +27.4 [+17.8, +37.0] p=0.000  VMME-short: +31.5 [+20.4, +42.6] p=0.000
+

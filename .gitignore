@@ -13,3 +13,11 @@ paper/pilot_build.log
 paper/pilot_report.aux
 paper/pilot_report.log
 paper/pilot_report.out
+
+# benchmark data: symlinks into /home/c3-0/datasets, never committed
+workspace/eqmem_data/
+/data
+# experiment results under workspace/eqmem_runs are committed; skip the per-shard copies (rows.jsonl already merges them)
+workspace/eqmem_runs/**/shard_*.jsonl
+# per-question attention traces (--trace): several GB, keep on disk only
+workspace/eqmem_runs/**/traces/

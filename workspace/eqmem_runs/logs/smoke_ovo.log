@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:05,  1.49s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.43s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.46s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.47s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.10s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.26s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 0] 2 questions | protocol online | methods ['fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 8, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': inf, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] finished 2 questions in 3.0 min
+worker exit codes [0] restarts [0]
+fluxmem                      {"categories": {"realtime": null, "backward": 50.0, "forward": null}, "overall": 16.67, "n": 2, "n_rows": 2, "mean_tokens": 15691.5}
+full                         {"categories": {"realtime": null, "backward": 50.0, "forward": null}, "overall": 16.67, "n": 2, "n_rows": 2, "mean_tokens": 56663.5}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/smoke_ovo/ovobench/errors_*.jsonl)

@@ -1,0 +1,192 @@
+=== job 418608  bench=videomme  start Thu Dec  3 11:33:18 EST 2026
+videomme: 300 development questions from 100 videos -> /home/av354855/EQMEM/splits/offline_dev.json
+--- videomme k32 start Thu Dec  3 11:33:22 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.01s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.02s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.06it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.05it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.06it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.05it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:01,  1.02s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:01,  1.02s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:04<00:00,  1.16it/s]
+
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 32, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 0] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 32, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] 10/150 questions, 9.1 s/question, host memory 2.5 GB, GPU peak 17.7 GB
+[shard 1] 10/150 questions, 9.2 s/question, host memory 2.5 GB, GPU peak 17.7 GB
+[h264 @ 0x8dde4540] mmco: unref short failure
+[h264 @ 0x73aae400] mmco: unref short failure
+[h264 @ 0x40d2fd00] mmco: unref short failure
+[shard 0] 20/150 questions, 9.5 s/question, host memory 2.5 GB, GPU peak 17.7 GB
+[shard 1] 20/150 questions, 9.7 s/question, host memory 2.5 GB, GPU peak 17.7 GB
+[shard 0] 30/150 questions, 13.9 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 1] 30/150 questions, 14.1 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 1] 40/150 questions, 24.8 s/question, host memory 2.6 GB, GPU peak 18.4 GB
+[shard 0] 40/150 questions, 25.3 s/question, host memory 2.5 GB, GPU peak 18.4 GB
+[shard 1] 50/150 questions, 28.0 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 0] 50/150 questions, 28.8 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 60/150 questions, 32.3 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 0] 60/150 questions, 34.8 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 70/150 questions, 35.3 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 0] 70/150 questions, 38.2 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 80/150 questions, 36.6 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 0] 80/150 questions, 39.2 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 90/150 questions, 38.9 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 90/150 questions, 41.3 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[h264 @ 0x7e1b8a40] mmco: unref short failure
+[h264 @ 0x7e1b8a40] mmco: unref short failure
+[h264 @ 0x7e60c440] mmco: unref short failure
+[h264 @ 0x7e60c440] mmco: unref short failure
+[shard 1] 100/150 questions, 45.6 s/question, host memory 2.7 GB, GPU peak 19.2 GB
+[h264 @ 0x838edbc0] mmco: unref short failure
+[h264 @ 0x838edbc0] mmco: unref short failure
+[shard 0] 100/150 questions, 47.8 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 110/150 questions, 54.7 s/question, host memory 2.7 GB, GPU peak 19.2 GB
+[shard 0] 110/150 questions, 56.1 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 120/150 questions, 65.3 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 120/150 questions, 65.4 s/question, host memory 2.9 GB, GPU peak 19.2 GB
+[shard 1] 130/150 questions, 73.5 s/question, host memory 2.8 GB, GPU peak 19.2 GB
+[shard 0] 130/150 questions, 73.9 s/question, host memory 2.7 GB, GPU peak 19.2 GB
+[shard 1] 140/150 questions, 80.0 s/question, host memory 2.8 GB, GPU peak 19.2 GB
+[shard 0] 140/150 questions, 80.5 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 150/150 questions, 84.9 s/question, host memory 2.7 GB, GPU peak 19.2 GB
+[shard 1] finished 150 questions in 212.4 min
+[shard 0] 150/150 questions, 85.7 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] finished 150 questions in 214.3 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k32                    {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 5788.45}
+eqmem_k32_memory             {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 4769.31}
+eqmem_k32_perception         {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/videomme/errors_*.jsonl)
+--- videomme k32 end Thu Dec  3 15:08:20 EST 2026
+--- videomme k128 start Thu Dec  3 15:08:20 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.03it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.00s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.18it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.15it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.18it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.14it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.14it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.52it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.32it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.27it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 128, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 0] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 128, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] 10/150 questions, 8.5 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[shard 1] 10/150 questions, 8.6 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[h264 @ 0x1d285080] mmco: unref short failure
+[h264 @ 0x7dbab580] mmco: unref short failure
+[h264 @ 0x7dbab580] mmco: unref short failure
+[shard 0] 20/150 questions, 9.2 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[shard 1] 20/150 questions, 9.3 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[shard 0] 30/150 questions, 14.1 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[shard 1] 30/150 questions, 14.3 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[shard 1] 40/150 questions, 24.2 s/question, host memory 2.5 GB, GPU peak 20.5 GB
+[shard 0] 40/150 questions, 24.8 s/question, host memory 2.5 GB, GPU peak 20.5 GB
+[shard 1] 50/150 questions, 27.7 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 0] 50/150 questions, 28.5 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 1] 60/150 questions, 32.1 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 0] 60/150 questions, 35.0 s/question, host memory 2.6 GB, GPU peak 20.7 GB
+[shard 1] 70/150 questions, 35.0 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 0] 70/150 questions, 38.1 s/question, host memory 2.6 GB, GPU peak 20.7 GB
+[shard 1] 80/150 questions, 36.3 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 0] 80/150 questions, 39.2 s/question, host memory 2.6 GB, GPU peak 20.7 GB
+[shard 1] 90/150 questions, 39.2 s/question, host memory 2.5 GB, GPU peak 20.7 GB
+[shard 0] 90/150 questions, 41.8 s/question, host memory 2.6 GB, GPU peak 20.7 GB
+[h264 @ 0x61998780] mmco: unref short failure
+[h264 @ 0x61998780] mmco: unref short failure
+[h264 @ 0x6196eac0] mmco: unref short failure
+[h264 @ 0x6196eac0] mmco: unref short failure
+[shard 1] 100/150 questions, 45.9 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[h264 @ 0x8e8d7c40] mmco: unref short failure
+[h264 @ 0x8e8d7c40] mmco: unref short failure
+[shard 0] 100/150 questions, 48.1 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 1] 110/150 questions, 54.7 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 0] 110/150 questions, 56.4 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 1] 120/150 questions, 64.8 s/question, host memory 2.9 GB, GPU peak 20.8 GB
+[shard 0] 120/150 questions, 65.2 s/question, host memory 2.8 GB, GPU peak 20.8 GB
+[shard 1] 130/150 questions, 72.7 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 0] 130/150 questions, 74.0 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 1] 140/150 questions, 79.4 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 0] 140/150 questions, 80.8 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[shard 1] 150/150 questions, 84.1 s/question, host memory 3.0 GB, GPU peak 20.8 GB
+[shard 1] finished 150 questions in 210.3 min
+[shard 0] 150/150 questions, 85.6 s/question, host memory 2.7 GB, GPU peak 20.8 GB
+[shard 0] finished 150 questions in 214.1 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k128                   {"short": 83.33, "medium": 65.19, "long": 58.56, "all": 66.0, "n": 300, "n_rows": 300, "mean_tokens": 15309.73}
+eqmem_k128_memory            {"short": 83.33, "medium": 65.19, "long": 58.56, "all": 66.0, "n": 300, "n_rows": 300, "mean_tokens": 14290.59}
+eqmem_k128_perception        {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+eqmem_k32                    {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 5788.45}
+eqmem_k32_memory             {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 4769.31}
+eqmem_k32_perception         {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/videomme/errors_*.jsonl)
+--- videomme k128 end Thu Dec  3 18:42:48 EST 2026
+--- videomme kall start Thu Dec  3 18:42:48 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.02it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.01s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.13it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.10it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.15it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.11it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.12it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.07it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.50it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.30it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.25it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 0] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] 10/150 questions, 8.2 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[shard 1] 10/150 questions, 8.3 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[h264 @ 0x7006d500] mmco: unref short failure
+[h264 @ 0x83888680] mmco: unref short failure
+[h264 @ 0x835a1940] mmco: unref short failure
+[shard 1] 20/150 questions, 9.3 s/question, host memory 2.5 GB, GPU peak 18.0 GB
+[shard 0] 20/150 questions, 9.3 s/question, host memory 2.4 GB, GPU peak 18.0 GB
+[shard 0] 30/150 questions, 14.2 s/question, host memory 2.5 GB, GPU peak 23.9 GB
+[shard 1] 30/150 questions, 14.5 s/question, host memory 2.5 GB, GPU peak 23.9 GB
+[shard 1] 40/150 questions, 24.3 s/question, host memory 2.5 GB, GPU peak 26.0 GB
+[shard 0] 40/150 questions, 25.0 s/question, host memory 2.5 GB, GPU peak 26.0 GB
+[shard 1] 50/150 questions, 28.3 s/question, host memory 2.5 GB, GPU peak 29.9 GB
+[shard 0] 50/150 questions, 29.0 s/question, host memory 2.5 GB, GPU peak 29.9 GB
+[shard 1] 60/150 questions, 33.4 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[shard 0] 60/150 questions, 36.1 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[shard 1] 70/150 questions, 36.8 s/question, host memory 2.5 GB, GPU peak 29.9 GB
+[shard 0] 70/150 questions, 40.1 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[shard 1] 80/150 questions, 38.2 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[shard 0] 80/150 questions, 41.7 s/question, host memory 2.5 GB, GPU peak 29.9 GB
+[shard 1] 90/150 questions, 41.2 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[shard 0] 90/150 questions, 44.5 s/question, host memory 2.6 GB, GPU peak 29.9 GB
+[h264 @ 0x6fd1d440] mmco: unref short failure
+[h264 @ 0x6fd1d440] mmco: unref short failure
+[h264 @ 0x81b8e100] mmco: unref short failure
+[h264 @ 0x81b8e100] mmco: unref short failure
+[shard 1] 100/150 questions, 49.4 s/question, host memory 2.6 GB, GPU peak 30.0 GB
+[h264 @ 0x835923c0] mmco: unref short failure
+[h264 @ 0x835923c0] mmco: unref short failure
+[shard 0] 100/150 questions, 51.8 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] 110/150 questions, 58.7 s/question, host memory 2.6 GB, GPU peak 30.0 GB
+[shard 0] 110/150 questions, 60.5 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] 120/150 questions, 68.7 s/question, host memory 3.0 GB, GPU peak 30.0 GB
+[shard 0] 120/150 questions, 69.6 s/question, host memory 2.9 GB, GPU peak 30.1 GB
+[shard 1] 130/150 questions, 77.1 s/question, host memory 2.7 GB, GPU peak 30.0 GB
+[shard 0] 130/150 questions, 78.9 s/question, host memory 2.9 GB, GPU peak 30.1 GB
+[shard 1] 140/150 questions, 83.9 s/question, host memory 2.7 GB, GPU peak 30.0 GB
+[shard 0] 140/150 questions, 86.0 s/question, host memory 2.9 GB, GPU peak 30.1 GB
+[shard 1] 150/150 questions, 89.6 s/question, host memory 2.6 GB, GPU peak 30.0 GB
+[shard 1] finished 150 questions in 223.9 min
+[shard 0] 150/150 questions, 91.5 s/question, host memory 2.9 GB, GPU peak 30.1 GB
+[shard 0] finished 150 questions in 228.8 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k128                   {"short": 83.33, "medium": 65.19, "long": 58.56, "all": 66.0, "n": 300, "n_rows": 300, "mean_tokens": 15309.73}
+eqmem_k128_memory            {"short": 83.33, "medium": 65.19, "long": 58.56, "all": 66.0, "n": 300, "n_rows": 300, "mean_tokens": 14290.59}
+eqmem_k128_perception        {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+eqmem_k32                    {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 5788.45}
+eqmem_k32_memory             {"short": 83.33, "medium": 57.04, "long": 51.35, "all": 59.67, "n": 300, "n_rows": 300, "mean_tokens": 4769.31}
+eqmem_k32_perception         {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+eqmem_kall                   {"short": 83.33, "medium": 65.19, "long": 54.95, "all": 64.67, "n": 300, "n_rows": 300, "mean_tokens": 38959.24}
+eqmem_kall_memory            {"short": 83.33, "medium": 65.19, "long": 54.95, "all": 64.67, "n": 300, "n_rows": 300, "mean_tokens": 37940.1}
+eqmem_kall_perception        {"short": 51.85, "medium": 37.78, "long": 34.23, "all": 39.0, "n": 300, "n_rows": 300, "mean_tokens": 1019.15}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/videomme/errors_*.jsonl)
+--- videomme kall end Thu Dec  3 22:31:51 EST 2026
+=== job 418608  bench=videomme  end Thu Dec  3 22:32:01 EST 2026  -> compare the EQ rows in logs/offline_dev_videomme_*.txt

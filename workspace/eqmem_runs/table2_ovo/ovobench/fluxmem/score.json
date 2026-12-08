@@ -1,0 +1,20 @@
+{
+ "tasks": {
+  "EPM": 51.515151515151516,
+  "HLD": 29.032258064516128,
+  "ASI": 64.1891891891892,
+  "CRR": 52.916666666666664,
+  "SSR": 45.945945945945944,
+  "REC": 27.650429799426934
+ },
+ "categories": {
+  "realtime": null,
+  "backward": 48.24553292295227,
+  "forward": 42.17101413734651
+ },
+ "overall": 30.138849020099595,
+ "n": 2198,
+ "note": "overall divides by 3 even when a category is absent (official convention); the MC-only mean is 48.25",
+ "n_rows": 2198,
+ "mean_tokens": 8347.590991810737
+}

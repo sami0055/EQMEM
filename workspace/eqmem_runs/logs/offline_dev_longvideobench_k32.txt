@@ -1,0 +1,11 @@
+longvideobench: 301 questions, 169 videos
+row                          n      val      d15      d60     d600    d3600      tok
+P                          301     40.5     51.2     50.0     45.3     31.1    1.12k
+M                          301     54.8     58.5     71.4     62.8     43.2    4.20k
+EQ                         301     45.5     56.1     54.8     53.5     34.1    2.05k
+ORA                        301     59.5     63.4     73.8     69.8     47.0    5.32k
+deferral (5-fold over videos, alpha=0.02): harm 2.0%  gain 7.0%  deferred 21%  lambda 0.657, 0.592, 0.535, 0.596, 0.596
+  EQ-P                       ALL: +5.0 [+1.6, +8.7] p=0.012
+  EQ-M                       ALL: -9.3 [-13.6, -5.2] p=0.000
+  M-P                        ALL: +14.3 [+8.9, +19.8] p=0.000
+

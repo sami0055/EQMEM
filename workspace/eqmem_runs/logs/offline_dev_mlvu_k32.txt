@@ -1,0 +1,11 @@
+mlvu: 300 questions, 170 videos
+row                          n anomaly_    count      ego   needle    order   plotQA topic_re     mavg      tok
+P                          300     68.0     13.6     28.9     46.4     40.0     46.5     71.7     45.0    1.02k
+M                          300     64.0     22.7     60.0     73.2     60.0     67.6     89.1     62.4    4.75k
+EQ                         300     60.0     13.6     37.8     48.2     48.6     56.3     76.1     48.7    1.84k
+ORA                        300     84.0     22.7     64.4     76.8     65.7     70.4     89.1     67.6    5.77k
+deferral (5-fold over videos, alpha=0.02): harm 1.7%  gain 6.7%  deferred 17%  lambda 0.519, 0.536, 0.536, 0.531, 0.519
+  EQ-P                       ALL: +5.0 [+1.7, +8.3] p=0.007
+  EQ-M                       ALL: -15.0 [-20.0, -10.0] p=0.000
+  M-P                        ALL: +20.0 [+13.9, +25.9] p=0.000
+

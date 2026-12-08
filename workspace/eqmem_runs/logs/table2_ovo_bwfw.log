@@ -1,0 +1,848 @@
+=== job 417956 on c5-2  tasks=[backward forward]  gpus=0  wpg=2  start Wed Dec  2 14:52:33 EST 2026
+python: /home/av354855/EQMEM/.venv/bin/python
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:11<00:46, 11.60s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:11<00:46, 11.62s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:24<00:37, 12.60s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:24<00:37, 12.62s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:39<00:26, 13.33s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:39<00:26, 13.35s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:51<00:13, 13.11s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:51<00:13, 13.15s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:55<00:00,  9.56s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:55<00:00, 11.03s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:55<00:00,  9.57s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:55<00:00, 11.04s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 0] 1099 questions | protocol online | methods ['fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 8, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': inf, 'max_new_tokens': 128}
+[shard 1] 1099 questions | protocol online | methods ['fluxmem', 'full'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 8, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': inf, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[shard 0] 10/1099 questions, 67.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 10/1099 questions, 91.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 20/1099 questions, 66.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 20/1099 questions, 77.9 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 30/1099 questions, 71.9 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 30/1099 questions, 77.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 40/1099 questions, 72.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 40/1099 questions, 78.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 50/1099 questions, 72.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 50/1099 questions, 79.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 60/1099 questions, 72.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 60/1099 questions, 79.9 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 70/1099 questions, 74.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 70/1099 questions, 80.4 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 80/1099 questions, 73.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 90/1099 questions, 71.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 80/1099 questions, 80.4 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 100/1099 questions, 68.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 110/1099 questions, 63.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 90/1099 questions, 79.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 120/1099 questions, 60.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 130/1099 questions, 57.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 140/1099 questions, 55.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 100/1099 questions, 79.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 150/1099 questions, 53.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 110/1099 questions, 74.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 120/1099 questions, 69.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 130/1099 questions, 65.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 140/1099 questions, 62.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 160/1099 questions, 56.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 150/1099 questions, 60.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 170/1099 questions, 57.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 160/1099 questions, 62.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 180/1099 questions, 59.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 170/1099 questions, 64.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 190/1099 questions, 60.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 180/1099 questions, 65.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 200/1099 questions, 61.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 190/1099 questions, 66.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 210/1099 questions, 61.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 220/1099 questions, 59.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 230/1099 questions, 56.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 240/1099 questions, 54.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 250/1099 questions, 53.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 260/1099 questions, 51.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 200/1099 questions, 68.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[shard 0] 270/1099 questions, 51.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x6c54afc0] mmco: unref short failure
+[h264 @ 0x75fc9b80] mmco: unref short failure
+[h264 @ 0x26341e00] mmco: unref short failure
+[h264 @ 0x26341e00] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[shard 0] 280/1099 questions, 50.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6c54f840] mmco: unref short failure
+[h264 @ 0x6c54f840] mmco: unref short failure
+[shard 1] 210/1099 questions, 67.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 220/1099 questions, 65.0 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[shard 1] 230/1099 questions, 62.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[shard 1] 240/1099 questions, 60.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[shard 0] 290/1099 questions, 50.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75fc9b80] mmco: unref short failure
+[h264 @ 0x75fc9b80] mmco: unref short failure
+[h264 @ 0x75fc9b80] mmco: unref short failure
+[h264 @ 0x78202280] mmco: unref short failure
+[h264 @ 0x78202280] mmco: unref short failure
+[h264 @ 0x78202280] mmco: unref short failure
+[shard 1] 250/1099 questions, 58.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[shard 0] 300/1099 questions, 49.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x1dea49c0] mmco: unref short failure
+[h264 @ 0x1dea49c0] mmco: unref short failure
+[h264 @ 0x1dea49c0] mmco: unref short failure
+[h264 @ 0x1dea49c0] mmco: unref short failure
+[shard 0] 310/1099 questions, 47.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[h264 @ 0x1de7ca40] mmco: unref short failure
+[shard 1] 260/1099 questions, 57.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 320/1099 questions, 46.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 270/1099 questions, 56.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[h264 @ 0x18ffad40] mmco: unref short failure
+[shard 0] 330/1099 questions, 46.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x69f47800] mmco: unref short failure
+[h264 @ 0x69f47800] mmco: unref short failure
+[h264 @ 0x69e95400] mmco: unref short failure
+[shard 0] 340/1099 questions, 45.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 280/1099 questions, 56.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x18ffad40] mmco: unref short failure
+[shard 0] 350/1099 questions, 45.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x68b23180] mmco: unref short failure
+[h264 @ 0x68b23180] mmco: unref short failure
+[h264 @ 0x6a098580] mmco: unref short failure
+[h264 @ 0x6a098580] mmco: unref short failure
+[shard 0] 360/1099 questions, 44.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[shard 0] 370/1099 questions, 44.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 290/1099 questions, 56.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x1e8faf80] mmco: unref short failure
+[h264 @ 0x1e8faf80] mmco: unref short failure
+[h264 @ 0x1e8faf80] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[h264 @ 0x68ddb440] mmco: unref short failure
+[shard 0] 380/1099 questions, 43.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 300/1099 questions, 55.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 310/1099 questions, 53.9 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 390/1099 questions, 43.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 320/1099 questions, 52.9 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 400/1099 questions, 43.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 330/1099 questions, 52.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 410/1099 questions, 42.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 340/1099 questions, 51.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 420/1099 questions, 42.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 350/1099 questions, 50.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 430/1099 questions, 41.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 360/1099 questions, 50.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6c594cc0] mmco: unref short failure
+[h264 @ 0x6c594cc0] mmco: unref short failure
+[h264 @ 0x6c5953c0] mmco: unref short failure
+[h264 @ 0x6c5953c0] mmco: unref short failure
+[h264 @ 0x6c594cc0] mmco: unref short failure
+[h264 @ 0x6c594cc0] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[shard 0] 440/1099 questions, 41.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[shard 1] 370/1099 questions, 49.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[shard 0] 450/1099 questions, 40.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 380/1099 questions, 48.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 460/1099 questions, 40.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77333640] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[h264 @ 0x77a2d000] mmco: unref short failure
+[shard 1] 390/1099 questions, 48.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 470/1099 questions, 40.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 400/1099 questions, 47.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 480/1099 questions, 40.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 410/1099 questions, 47.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 490/1099 questions, 39.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 420/1099 questions, 46.7 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 500/1099 questions, 39.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 430/1099 questions, 46.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[shard 1] 440/1099 questions, 45.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[shard 0] 510/1099 questions, 39.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6a7c7e00] mmco: unref short failure
+[h264 @ 0x6a7c7e00] mmco: unref short failure
+[shard 0] 520/1099 questions, 39.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 450/1099 questions, 45.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 460/1099 questions, 44.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x6923c480] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x1c0706c0] mmco: unref short failure
+[h264 @ 0x1c0706c0] mmco: unref short failure
+[h264 @ 0x1c0706c0] mmco: unref short failure
+[h264 @ 0x1c0706c0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x7754ecc0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[shard 0] 530/1099 questions, 39.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 470/1099 questions, 44.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 540/1099 questions, 38.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[shard 1] 480/1099 questions, 43.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[h264 @ 0x2968bc80] mmco: unref short failure
+[shard 0] 550/1099 questions, 38.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 490/1099 questions, 43.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[h264 @ 0x77648cc0] mmco: unref short failure
+[shard 0] 560/1099 questions, 38.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 500/1099 questions, 43.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 570/1099 questions, 38.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 510/1099 questions, 42.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x6c53f100] mmco: unref short failure
+[h264 @ 0x6c53f100] mmco: unref short failure
+[shard 1] 520/1099 questions, 42.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 0] 580/1099 questions, 38.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x18f489c0] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[shard 0] 590/1099 questions, 38.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 530/1099 questions, 42.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 1] 540/1099 questions, 42.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[h264 @ 0x1744fb80] mmco: unref short failure
+[shard 0] 600/1099 questions, 38.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x76cef9c0] mmco: unref short failure
+[h264 @ 0x76cef9c0] mmco: unref short failure
+[h264 @ 0x76cef9c0] mmco: unref short failure
+[h264 @ 0x76cef9c0] mmco: unref short failure
+[shard 1] 550/1099 questions, 41.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x24a3f740] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x75fd6d00] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x75f75b40] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[shard 1] 560/1099 questions, 41.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 610/1099 questions, 38.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 570/1099 questions, 41.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[shard 0] 620/1099 questions, 38.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x69144380] mmco: unref short failure
+[h264 @ 0x69144380] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x16f33940] mmco: unref short failure
+[h264 @ 0x16f33940] mmco: unref short failure
+[shard 0] 630/1099 questions, 38.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 580/1099 questions, 41.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x69e56800] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[shard 0] 640/1099 questions, 37.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x175c4a40] mmco: unref short failure
+[shard 1] 590/1099 questions, 41.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[h264 @ 0x175c4a40] mmco: unref short failure
+[shard 0] 650/1099 questions, 37.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[shard 0] 660/1099 questions, 37.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 600/1099 questions, 41.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[h264 @ 0x6a070fc0] mmco: unref short failure
+[shard 0] 670/1099 questions, 37.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 680/1099 questions, 37.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 610/1099 questions, 41.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 1] 620/1099 questions, 41.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 0] 690/1099 questions, 37.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x768bf880] mmco: unref short failure
+[h264 @ 0x768bf880] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 1] 630/1099 questions, 40.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 700/1099 questions, 36.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 640/1099 questions, 40.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 650/1099 questions, 40.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 710/1099 questions, 36.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[shard 1] 660/1099 questions, 39.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[h264 @ 0x7754c2c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[h264 @ 0x75f95280] mmco: unref short failure
+[shard 1] 670/1099 questions, 39.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 720/1099 questions, 37.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x24982bc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x7709a7c0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[h264 @ 0x774e9cc0] mmco: unref short failure
+[shard 0] 730/1099 questions, 36.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 680/1099 questions, 39.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x69174800] mmco: unref short failure
+[h264 @ 0x69174800] mmco: unref short failure
+[h264 @ 0x69174800] mmco: unref short failure
+[h264 @ 0x69174800] mmco: unref short failure
+[h264 @ 0x69174800] mmco: unref short failure
+[shard 0] 740/1099 questions, 36.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[h264 @ 0x6a418c80] mmco: unref short failure
+[shard 1] 690/1099 questions, 39.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x69fefd40] mmco: unref short failure
+[h264 @ 0x68b8b880] mmco: unref short failure
+[h264 @ 0x68b8b880] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[shard 0] 750/1099 questions, 36.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 700/1099 questions, 39.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 760/1099 questions, 36.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 770/1099 questions, 35.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 780/1099 questions, 35.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 790/1099 questions, 35.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 800/1099 questions, 34.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 810/1099 questions, 34.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 710/1099 questions, 39.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[shard 0] 820/1099 questions, 34.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[shard 0] 830/1099 questions, 33.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[shard 0] 840/1099 questions, 33.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[shard 0] 850/1099 questions, 33.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[shard 0] 860/1099 questions, 32.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 720/1099 questions, 39.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x1dedd940] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[h264 @ 0x6a107840] mmco: unref short failure
+[shard 0] 870/1099 questions, 32.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x6a7c7080] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[h264 @ 0x17481640] mmco: unref short failure
+[shard 0] 880/1099 questions, 32.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 730/1099 questions, 39.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 890/1099 questions, 32.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 900/1099 questions, 31.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 910/1099 questions, 31.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 920/1099 questions, 31.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 930/1099 questions, 30.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 740/1099 questions, 38.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 940/1099 questions, 30.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 950/1099 questions, 30.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 960/1099 questions, 30.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 970/1099 questions, 29.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 750/1099 questions, 38.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 980/1099 questions, 29.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 990/1099 questions, 29.4 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 760/1099 questions, 38.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 1000/1099 questions, 29.2 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 770/1099 questions, 37.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 780/1099 questions, 37.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 1010/1099 questions, 29.0 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 790/1099 questions, 37.1 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 1020/1099 questions, 28.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 800/1099 questions, 36.7 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 810/1099 questions, 36.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 1030/1099 questions, 28.6 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 1040/1099 questions, 28.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 820/1099 questions, 36.0 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 1050/1099 questions, 28.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 830/1099 questions, 35.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 840/1099 questions, 35.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 1060/1099 questions, 27.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 850/1099 questions, 34.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 1070/1099 questions, 27.8 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] 1080/1099 questions, 27.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 860/1099 questions, 34.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 0] 1090/1099 questions, 27.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 0] finished 1099 questions in 497.1 min
+[shard 1] 870/1099 questions, 34.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 880/1099 questions, 34.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 890/1099 questions, 33.7 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 900/1099 questions, 33.4 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 910/1099 questions, 33.1 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 920/1099 questions, 32.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 930/1099 questions, 32.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 940/1099 questions, 32.2 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 950/1099 questions, 31.9 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 960/1099 questions, 31.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 970/1099 questions, 31.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 980/1099 questions, 31.0 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 990/1099 questions, 30.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1000/1099 questions, 30.5 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1010/1099 questions, 30.3 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1020/1099 questions, 30.0 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1030/1099 questions, 29.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1040/1099 questions, 29.5 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 1050/1099 questions, 29.3 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 1060/1099 questions, 29.1 s/question, host memory 2.8 GB, GPU peak 29.9 GB
+[shard 1] 1070/1099 questions, 28.8 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1080/1099 questions, 28.6 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] 1090/1099 questions, 28.4 s/question, host memory 2.7 GB, GPU peak 29.9 GB
+[shard 1] finished 1099 questions in 516.1 min
+worker exit codes [0, 0] restarts [0, 0]
+fluxmem                      {"categories": {"realtime": null, "backward": 48.24553292295227, "forward": 42.17101413734651}, "overall": 30.14, "n": 2198, "n_rows": 2198, "mean_tokens": 8347.59}
+full                         {"categories": {"realtime": null, "backward": 46.3202205137689, "forward": 41.75821763951715}, "overall": 29.36, "n": 2198, "n_rows": 2198, "mean_tokens": 20809.23}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/table2_ovo/ovobench/errors_*.jsonl)
+=== job 417956 end Wed Dec  2 23:30:01 EST 2026

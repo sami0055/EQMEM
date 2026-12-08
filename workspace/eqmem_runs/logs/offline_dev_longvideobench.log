@@ -1,0 +1,384 @@
+=== job 418608  bench=longvideobench  start Fri Dec  4 07:57:36 EST 2026
+longvideobench: 301 development questions from 169 videos -> /home/av354855/EQMEM/splits/offline_dev.json
+--- longvideobench k32 start Fri Dec  4 07:57:38 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.04it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.01it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.17it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.14it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.17it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.13it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.13it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.32it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.27it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 32, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 0] 151 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 32, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[h264 @ 0x560a4940] mmco: unref short failure
+[h264 @ 0x74aae080] mmco: unref short failure
+[shard 0] 10/151 questions, 49.7 s/question, host memory 2.4 GB, GPU peak 18.1 GB
+[shard 1] 10/150 questions, 50.1 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x63ea2040] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x672dd480] mmco: unref short failure
+[h264 @ 0x63eaafc0] mmco: unref short failure
+[h264 @ 0x63eaafc0] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x230287c0] mmco: unref short failure
+[h264 @ 0x230287c0] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[shard 0] 20/151 questions, 43.9 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[h264 @ 0x61c41140] mmco: unref short failure
+[shard 1] 20/150 questions, 45.9 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 0] 30/151 questions, 41.8 s/question, host memory 2.4 GB, GPU peak 18.1 GB
+[shard 1] 30/150 questions, 43.8 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 0] 40/151 questions, 33.9 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 0] 50/151 questions, 27.8 s/question, host memory 2.4 GB, GPU peak 18.1 GB
+[shard 1] 40/150 questions, 35.5 s/question, host memory 2.5 GB, GPU peak 18.1 GB
+[shard 1] 50/150 questions, 30.5 s/question, host memory 2.5 GB, GPU peak 18.9 GB
+[shard 0] 60/151 questions, 45.1 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 60/150 questions, 47.1 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x66d408c0] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x628c3100] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[h264 @ 0x585d1140] mmco: unref short failure
+[shard 0] 70/151 questions, 55.9 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 70/150 questions, 58.1 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 80/151 questions, 64.7 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 80/150 questions, 67.9 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 90/151 questions, 73.0 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 90/150 questions, 75.5 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[h264 @ 0x6680c480] mmco: unref short failure
+[shard 1] 100/150 questions, 75.8 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 100/151 questions, 75.9 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 110/150 questions, 80.2 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 110/151 questions, 80.3 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 120/150 questions, 76.0 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 120/151 questions, 77.0 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 130/150 questions, 75.7 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 130/151 questions, 77.0 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 1] 140/150 questions, 71.6 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 0] 140/151 questions, 72.7 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] 150/150 questions, 71.2 s/question, host memory 2.6 GB, GPU peak 19.2 GB
+[shard 1] finished 150 questions in 178.0 min
+[shard 0] 150/151 questions, 71.7 s/question, host memory 2.5 GB, GPU peak 19.2 GB
+[shard 0] finished 151 questions in 179.5 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k32                    {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 5316.53}
+eqmem_k32_memory             {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 4196.91}
+eqmem_k32_perception         {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/longvideobench/errors_*.jsonl)
+--- longvideobench k32 end Fri Dec  4 10:57:30 EST 2026
+--- longvideobench k128 start Fri Dec  4 10:57:30 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.08it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.02it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.21it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.16it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.20it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.15it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.15it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.34it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.46it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.28it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 0] 151 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 128, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 128, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x498206c0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[shard 1] 10/150 questions, 52.8 s/question, host memory 2.4 GB, GPU peak 20.4 GB
+[shard 0] 10/151 questions, 53.0 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x46a6a840] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x618a6bc0] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[shard 0] 20/151 questions, 50.0 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[h264 @ 0x49f10f80] mmco: unref short failure
+[h264 @ 0x49f10f80] mmco: unref short failure
+[shard 1] 20/150 questions, 52.0 s/question, host memory 2.4 GB, GPU peak 20.4 GB
+[shard 0] 30/151 questions, 47.2 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[shard 1] 30/150 questions, 49.3 s/question, host memory 2.4 GB, GPU peak 20.4 GB
+[shard 0] 40/151 questions, 37.9 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[shard 0] 50/151 questions, 31.0 s/question, host memory 2.5 GB, GPU peak 20.4 GB
+[shard 1] 40/150 questions, 39.8 s/question, host memory 2.4 GB, GPU peak 20.4 GB
+[shard 1] 50/150 questions, 34.7 s/question, host memory 2.4 GB, GPU peak 20.7 GB
+[shard 0] 60/151 questions, 50.2 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 60/150 questions, 52.5 s/question, host memory 2.6 GB, GPU peak 20.8 GB
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x70af7540] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x1444ba40] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[h264 @ 0x637979c0] mmco: unref short failure
+[shard 0] 70/151 questions, 60.1 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 70/150 questions, 62.8 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 80/151 questions, 68.7 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 80/150 questions, 71.7 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 90/151 questions, 77.5 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 90/150 questions, 78.8 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 100/150 questions, 79.3 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[h264 @ 0x618a9a40] mmco: unref short failure
+[shard 0] 100/151 questions, 80.7 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 110/150 questions, 80.5 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 110/151 questions, 81.7 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 120/150 questions, 76.2 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 120/151 questions, 78.6 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 130/150 questions, 76.0 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 140/150 questions, 71.7 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 130/151 questions, 78.4 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] 140/151 questions, 74.0 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] 150/150 questions, 71.3 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 1] finished 150 questions in 178.3 min
+[shard 0] 150/151 questions, 72.5 s/question, host memory 2.6 GB, GPU peak 20.9 GB
+[shard 0] finished 151 questions in 181.7 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k128                   {"val": 54.49, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 59.3, "duration_3600": 44.7, "n_rows": 301, "mean_tokens": 13478.28}
+eqmem_k128_memory            {"val": 54.49, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 59.3, "duration_3600": 44.7, "n_rows": 301, "mean_tokens": 12358.66}
+eqmem_k128_perception        {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+eqmem_k32                    {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 5316.53}
+eqmem_k32_memory             {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 4196.91}
+eqmem_k32_perception         {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/longvideobench/errors_*.jsonl)
+--- longvideobench k128 end Fri Dec  4 13:59:33 EST 2026
+--- longvideobench kall start Fri Dec  4 13:59:33 EST 2026
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.07it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.02it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.20it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.15it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.19it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.14it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.15it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.34it/s]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.27it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[shard 1] 150 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+[shard 0] 151 questions | protocol offline | methods ['eqmem'] | reader {'window_frames': 4, 'window_res': 'h', 'memory_groups': 4096, 'layout': '2b', 'cues': False, 'store_groups': None, 'store_policy': 'uni', 'alpha': 0.02, 'lam': 0.0, 'max_new_tokens': 128}
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/av354855/EQMEM/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x3b16b880] mmco: unref short failure
+[shard 0] 10/151 questions, 55.7 s/question, host memory 2.4 GB, GPU peak 24.4 GB
+[shard 1] 10/150 questions, 56.2 s/question, host memory 2.5 GB, GPU peak 24.4 GB
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x6d2d1500] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x4e531440] mmco: unref short failure
+[h264 @ 0x6c901c40] mmco: unref short failure
+[h264 @ 0x6c901c40] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x18016600] mmco: unref short failure
+[h264 @ 0x18016600] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[shard 0] 20/151 questions, 49.9 s/question, host memory 2.7 GB, GPU peak 24.4 GB
+[h264 @ 0x7e829880] mmco: unref short failure
+[h264 @ 0x7e829880] mmco: unref short failure
+[shard 1] 20/150 questions, 52.1 s/question, host memory 2.5 GB, GPU peak 24.4 GB
+[shard 0] 30/151 questions, 46.8 s/question, host memory 2.4 GB, GPU peak 24.4 GB
+[shard 1] 30/150 questions, 49.0 s/question, host memory 2.5 GB, GPU peak 24.4 GB
+[shard 0] 40/151 questions, 37.3 s/question, host memory 2.4 GB, GPU peak 24.4 GB
+[shard 0] 50/151 questions, 30.6 s/question, host memory 2.4 GB, GPU peak 24.4 GB
+[shard 1] 40/150 questions, 39.4 s/question, host memory 2.5 GB, GPU peak 24.4 GB
+[shard 1] 50/150 questions, 33.9 s/question, host memory 2.5 GB, GPU peak 28.6 GB
+[shard 0] 60/151 questions, 44.5 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 60/150 questions, 47.7 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x6d2db140] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[h264 @ 0x4c155340] mmco: unref short failure
+[shard 0] 70/151 questions, 57.2 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 70/150 questions, 59.5 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 80/151 questions, 64.9 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] 80/150 questions, 69.1 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 90/151 questions, 74.6 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 90/150 questions, 76.8 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[h264 @ 0x4a209940] mmco: unref short failure
+[shard 1] 100/150 questions, 78.1 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 100/151 questions, 78.8 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 110/150 questions, 78.4 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 110/151 questions, 78.9 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 120/150 questions, 73.9 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 120/151 questions, 75.2 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 1] 130/150 questions, 73.6 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] 140/150 questions, 69.6 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 0] 130/151 questions, 75.4 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 0] 140/151 questions, 71.1 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] 150/150 questions, 69.0 s/question, host memory 2.6 GB, GPU peak 30.1 GB
+[shard 1] finished 150 questions in 172.6 min
+[shard 0] 150/151 questions, 70.0 s/question, host memory 2.5 GB, GPU peak 30.1 GB
+[shard 0] finished 151 questions in 175.3 min
+worker exit codes [0, 0] restarts [0, 0]
+eqmem_k128                   {"val": 54.49, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 59.3, "duration_3600": 44.7, "n_rows": 301, "mean_tokens": 13478.28}
+eqmem_k128_memory            {"val": 54.49, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 59.3, "duration_3600": 44.7, "n_rows": 301, "mean_tokens": 12358.66}
+eqmem_k128_perception        {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+eqmem_k32                    {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 5316.53}
+eqmem_k32_memory             {"val": 54.82, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 62.79, "duration_3600": 43.18, "n_rows": 301, "mean_tokens": 4196.91}
+eqmem_k32_perception         {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+eqmem_kall                   {"val": 55.81, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 61.63, "duration_3600": 46.21, "n_rows": 301, "mean_tokens": 35309.33}
+eqmem_kall_memory            {"val": 55.81, "n": 301, "duration_15": 58.54, "duration_60": 71.43, "duration_600": 61.63, "duration_3600": 46.21, "n_rows": 301, "mean_tokens": 34189.71}
+eqmem_kall_perception        {"val": 40.53, "n": 301, "duration_15": 51.22, "duration_60": 50.0, "duration_600": 45.35, "duration_3600": 31.06, "n_rows": 301, "mean_tokens": 1119.62}
+errors logged so far: 0 (see /home/av354855/EQMEM/workspace/eqmem_runs/offline_dev/longvideobench/errors_*.jsonl)
+--- longvideobench kall end Fri Dec  4 16:55:11 EST 2026
+=== job 418608  bench=longvideobench  end Fri Dec  4 16:55:18 EST 2026  -> compare the EQ rows in logs/offline_dev_longvideobench_*.txt
